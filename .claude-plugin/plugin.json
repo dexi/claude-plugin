@@ -2,7 +2,8 @@
   "name": "dexi",
   "displayName": "Dexi",
   "description": "Connect Claude to your Dexi notes: shared memory across assistants, search and capture knowledge mid-session, and spaced-repetition reviews on your due cards",
-  "version": "1.4.0",
+  "version": "1.4.1",
+  "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "author": {
     "name": "Dexi",
