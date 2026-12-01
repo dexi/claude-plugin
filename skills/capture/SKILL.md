@@ -16,4 +16,6 @@ How to write the note:
 
 Call `create_note` with the title and body. Then confirm to the user with the note title and its link: `https://app.dexi.net/dashboard/notes/<id>` (using the `id` from the tool result).
 
+**Dexi Guard.** On a connection where notes come back with `guarded: true` and placeholders such as `<CREDIT_CARD_1>`, add to an existing note with `update_note` and `mode: "append"` — replacing the text of a note that has hidden values is refused, because it would overwrite them. Never write a placeholder into a note as if it were the value. What you save is stored as written; the response shows it back with any restricted values already replaced.
+
 If `create_note` fails because the note limit was reached, relay the message to the user — don't retry.
